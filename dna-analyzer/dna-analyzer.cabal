@@ -1,0 +1,36 @@
+cabal-version:       2.2
+
+name:                dna-analyzer
+version:             0.1.0.0
+-- synopsis:
+-- description:
+homepage:            https://github.com/april-hpxd/dna-analyzer#readme
+license:             MIT
+author:              april-hpxd
+maintainer:          aruslanova@knox.edu
+copyright:           2025 april-hpxd
+category:            Web
+build-type:          Simple
+extra-source-files:  README.md
+
+executable dna-analyzer
+  hs-source-dirs:      app, src
+  main-is:             Main.hs
+  other-modules:       DNA, Analysis, Utils
+  default-language:    Haskell2010
+  build-depends:       base >= 4.7 && < 5,
+                       text,
+                       containers
+  ghc-options:         -Wall
+                       -Wcompat
+                       -Widentities
+                       -Wincomplete-record-updates
+                       -Wincomplete-uni-patterns
+                       -Wmissing-export-lists
+                       -Wmissing-home-modules
+                       -Wpartial-fields
+                       -Wredundant-constraints
+
+source-repository head
+  type:     git
+  location: https://github.com/githubuser/dna-analyzer
